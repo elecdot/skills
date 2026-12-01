@@ -30,6 +30,12 @@ understanding and open choices across both without changing the base skills.
 - [shape-this-quiz](/shape-this-quiz/SKILL.md): Build a shared understanding
 of a problem, the paths worth considering, and why their differences matter
 before detailed questioning, planning, or commitment.
+> The main agent investigates when it needs research to frame the question.
+> We dropped the dedicated shaping subagent because its role overlapped with
+> [research](/research/SKILL.md) and its added value was unclear. If we observe
+> the main agent settling on a framing too early, we'll use that case to decide
+> whether an independent first reading or another approach would help.
+
 - [grilling](/grilling/SKILL.md): Interview the user relentlessly about a plan,
 decision, or idea until every branch of the design tree is resolved. The
 reusable interview primitive behind `grill-me`, `grill-with-docs`, `triage`,
