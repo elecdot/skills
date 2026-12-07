@@ -24,6 +24,9 @@ this update changes the skill sources and seed templates only.
 
 ## Productivity
 
+- [retro](/retro/SKILL.md) reviews a real task for lessons about prompts,
+  agent behavior, and repository design. To keep working in the original
+  conversation, branch it and invoke `/retro` in the new branch.
 - [shape-and-grill](/shape-and-grill/SKILL.md): Guide a discussion between
 problem exploration and scoped decision interviews, carrying shared
 understanding and open choices across both without changing the base skills.
