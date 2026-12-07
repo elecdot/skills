@@ -54,6 +54,12 @@ agents: skills, AGENTS.md/CLAUDE.md, and any doc an agent reaches by a pointer.
 - [write-better-english](/write-better-english/SKILL.md): Turn settled ideas
 in Chinese, English, or both into natural, context-appropriate English while
 preserving meaning and voice.
+- [independent-review](/independent-review/SKILL.md) asks a fresh reviewer to
+check a claim that later work depends on or judge a deliverable against its
+original brief.
+
+> In each retrospective, ask “相对已有检查，这一轮让我们多知道了什么？” See the [local review notes](./tmp/independent-review/).
+> Collect examples of recurring AI phrasing in final deliverables, with the surrounding text.
 
 ## Engineering
 
