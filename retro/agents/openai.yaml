@@ -1,5 +1,5 @@
 interface:
   display_name: "Retro"
-  short_description: "Review a task's prompts, agent behavior, and repo design."
+  short_description: "Review one task or find lessons across conversations."
 policy:
   allow_implicit_invocation: false
