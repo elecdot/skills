@@ -2,6 +2,10 @@
 
 > Skills currently use a flat directory structure. Some cross-skill references use relative paths (for example, in [shape-and-grill](/shape-and-grill/SKILL.md)). If the directory structure changes, these internal links must be updated and validated.
 
+The skills in this repository are distributed under the [MIT License](./LICENSE).
+If you share or adapt one of my original skills, I'd appreciate a link back
+so readers can find my work at [elecdot/skills](https://github.com/elecdot/skills).
+
 ## Sources and inspiration
 
 - [mattpocock/skills](https://github.com/mattpocock/skills)
@@ -10,7 +14,7 @@
     `improve-codebase-architecture`, `setup-matt-pocock-skills`, `triage`,
     `domain-modeling`, `codebase-design`, `implement`, `prototype`, `research`,
     `wayfinder`, `writing-for-agents`, `diagnosing-bugs`, `coding-retro` (upstream `retro`)
-- [skills.sh](https://www.skills.sh/)
+- [vercel-labs/skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills)
     - `find-skills`
 
 Matt-derived skills are selectively maintained. Reliability fixes and the
