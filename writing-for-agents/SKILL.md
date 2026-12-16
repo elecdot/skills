@@ -26,6 +26,14 @@ Every document and pointer you add spends one of two budgets:
 
 Material reached only through a pointer escapes context load at the price of the pointer's own line; material with no pointer at all rides entirely on cognitive load.
 
+## Delegation
+
+_What would this line make a future agent do or decide?_ "Check every caller" takes three words to read and can pull hundreds of files into context. Weigh the benefit against the cost of following the instruction each time it applies.
+
+Some work is valuable to the user in the doing. Consider what the user would lose by delegating it, even if the agent could deliver the same result. The user's part can usually stay unwritten.
+
+Before making a step a standing responsibility for the agent, ask _is this work necessary at all? If so, where is it best handled?_ For example, a clearer request can save a round of clarification, a predictable project layout can save a search, and a linter can enforce a mechanical rule.
+
 ## Information hierarchy
 
 A document is built from two content types: **steps** (the ordered actions the agent performs) and **reference** (definitions, rules, facts consulted on demand). The two mix freely: all steps (a recipe), all reference (a review's rules, this skill), or both. The core decision is where each piece sits on the **information hierarchy**, a ladder ranked by how immediately the agent needs the material:
