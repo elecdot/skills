@@ -1,0 +1,5 @@
+interface:
+  display_name: "Pickup"
+  short_description: "Bring inline messages and their context into the conversation"
+policy:
+  allow_implicit_invocation: false

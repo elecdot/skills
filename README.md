@@ -28,6 +28,11 @@ this update changes the skill sources and seed templates only.
 
 ## Productivity
 
+- [pickup](/pickup/SKILL.md) brings messages from your files into the current
+  conversation. Leave `@ai` for context, `@ai?` for discussion, or `@ai!` for
+  action. Invoke `$pickup` to collect them across the workspace, or attach
+  files or selections to narrow the search. Pickup clears temporary messages
+  as it addresses them. Ask for a read-only pass to keep them all.
 - [retro](/retro/SKILL.md) reviews work for lessons about prompts, agent
   behavior, and repository design. Branch an ongoing conversation and invoke
   `/retro` there. From a fresh conversation, specify a past thread or a group
