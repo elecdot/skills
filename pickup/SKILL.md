@@ -22,7 +22,9 @@ each message tied to its location and follow references between messages.
 Interpret the markers as shorthand within the current task's constraints.
 
 - `@ai` — a message, background, or a pointer to nearby material.
-- `@ai?` — a question or request for discussion.
+- `@ai?` — a question or request for discussion. When the wording
+  could also suggest an action, treat it as an invitation to
+  explore or propose the change.
 - `@ai!` — a request for action.
 
 ## Clean up as you work
