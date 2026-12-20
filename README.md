@@ -10,7 +10,7 @@ so readers can find my work at [elecdot/skills](https://github.com/elecdot/skill
 
 - [mattpocock/skills](https://github.com/mattpocock/skills)
     - `grilling`, `handoff`, `writing-great-skills`, `grill-with-docs`,
-    `zoom-out`, `code-review`, `ask-matt`, `tdd`, `to-tickets`, `to-spec`,
+    `code-review`, `ask-matt`, `tdd`, `to-tickets`, `to-spec`,
     `improve-codebase-architecture`, `setup-matt-pocock-skills`, `triage`,
     `domain-modeling`, `codebase-design`, `implement`, `prototype`, `research`,
     `wayfinder`, `writing-for-agents`, `diagnosing-bugs`, `coding-retro` (upstream `retro`)
@@ -100,8 +100,3 @@ isolate temporary state, and manage project dependency changes.
 - [prototype](/prototype/SKILL.md): Build a throwaway prototype to answer a design question, either a single shareable HTML file for state/logic questions, or several radically different UI variations toggleable from one route.
 - [research](/research/SKILL.md): Investigate a question against high-trust primary sources and capture the findings as a cited Markdown file in the repo, run as a background agent.
 - [tdd](/tdd/SKILL.md): Test-driven development through a red-green loop at pre-agreed seams. Builds one vertical slice at a time, with refactoring during review.
-
-## Deprecated
-
-- [zoom-out](/zoom-out/SKILL.md): Tell the agent to zoom out and give broader
-context or a higher-level perspective on an unfamiliar section of code.
