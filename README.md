@@ -32,6 +32,9 @@ this update changes the skill sources and seed templates only.
   behavior, and repository design. Branch an ongoing conversation and invoke
   `/retro` there. From a fresh conversation, specify a past thread or a group
   of tasks, such as a project's last three release reviews.
+- [to-obsidian](/to-obsidian/README.md) brings useful material into the
+  personal vault. Invoke `$to-obsidian` in a discussion, give it an article,
+  or ask to revisit past chats. A review can lead into writing together.
 - [shape-and-grill](/shape-and-grill/SKILL.md): Guide a discussion between
 problem exploration and scoped decision interviews, carrying shared
 understanding and open choices across both without changing the base skills.

@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Obsidian"
+  short_description: "Review a conversation or bring material into your vault"
+policy:
+  allow_implicit_invocation: false
